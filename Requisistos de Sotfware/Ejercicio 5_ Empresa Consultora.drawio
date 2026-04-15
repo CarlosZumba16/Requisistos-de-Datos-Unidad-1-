@@ -1,0 +1,170 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="gClcpprZXC-4_VF9iMZP">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="IrorZ5E536Ah-diO2z2i-4" parent="1" style="shape=table;html=1;whiteSpace=wrap;startSize=20;container=1;collapsible=0;childLayout=tableLayout;fillColor=none;swimlaneFillColor=#ffffff;strokeColor=none;" value="Carlos Zumba" vertex="1">
+          <mxGeometry height="770" width="720" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-5" parent="IrorZ5E536Ah-diO2z2i-4" style="shape=partialRectangle;html=1;whiteSpace=wrap;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;top=0;left=0;bottom=0;right=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="84" width="720" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-6" parent="IrorZ5E536Ah-diO2z2i-5" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=1;left=1;bottom=1;right=1;overflow=hidden;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="84" width="80" as="geometry">
+            <mxRectangle height="84" width="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-7" parent="IrorZ5E536Ah-diO2z2i-5" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=1;left=1;bottom=1;right=1;overflow=hidden;" value="Empleado" vertex="1">
+          <mxGeometry height="84" width="320" x="80" as="geometry">
+            <mxRectangle height="84" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-8" parent="IrorZ5E536Ah-diO2z2i-5" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=1;left=1;bottom=1;right=1;overflow=hidden;" value="Cliente" vertex="1">
+          <mxGeometry height="84" width="320" x="400" as="geometry">
+            <mxRectangle height="84" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-9" parent="IrorZ5E536Ah-diO2z2i-4" style="shape=partialRectangle;html=1;whiteSpace=wrap;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;top=1;left=1;bottom=1;right=1;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="291" width="720" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-10" parent="IrorZ5E536Ah-diO2z2i-9" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=1;left=1;bottom=1;right=1;overflow=hidden;horizontal=0;" value="" vertex="1">
+          <mxGeometry height="291" width="80" as="geometry">
+            <mxRectangle height="291" width="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-11" parent="IrorZ5E536Ah-diO2z2i-9" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=1;left=1;bottom=1;right=1;overflow=hidden;" value="" vertex="1">
+          <mxGeometry height="291" width="320" x="80" as="geometry">
+            <mxRectangle height="291" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-12" parent="IrorZ5E536Ah-diO2z2i-9" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=1;left=1;bottom=1;right=1;overflow=hidden;" value="" vertex="1">
+          <mxGeometry height="291" width="320" x="400" as="geometry">
+            <mxRectangle height="291" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-13" parent="IrorZ5E536Ah-diO2z2i-4" style="shape=partialRectangle;html=1;whiteSpace=wrap;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;top=1;left=1;bottom=1;right=1;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="375" width="720" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-14" parent="IrorZ5E536Ah-diO2z2i-13" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=1;left=1;bottom=1;right=1;overflow=hidden;horizontal=0;" value="" vertex="1">
+          <mxGeometry height="375" width="80" as="geometry">
+            <mxRectangle height="375" width="80" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-15" parent="IrorZ5E536Ah-diO2z2i-13" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=1;left=1;bottom=1;right=1;overflow=hidden;" value="" vertex="1">
+          <mxGeometry height="375" width="320" x="80" as="geometry">
+            <mxRectangle height="375" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-16" parent="IrorZ5E536Ah-diO2z2i-13" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=1;left=1;bottom=1;right=1;overflow=hidden;" value="" vertex="1">
+          <mxGeometry height="375" width="320" x="400" as="geometry">
+            <mxRectangle height="375" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-19" edge="1" parent="1" source="IrorZ5E536Ah-diO2z2i-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="IrorZ5E536Ah-diO2z2i-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-1" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="90" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-22" edge="1" parent="1" source="IrorZ5E536Ah-diO2z2i-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="IrorZ5E536Ah-diO2z2i-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="llamar el cliente" vertex="1">
+          <mxGeometry height="40" width="120" x="180" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-24" edge="1" parent="1" source="IrorZ5E536Ah-diO2z2i-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="IrorZ5E536Ah-diO2z2i-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="acordar cita" vertex="1">
+          <mxGeometry height="40" width="120" x="180" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-28" edge="1" parent="1" source="IrorZ5E536Ah-diO2z2i-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="IrorZ5E536Ah-diO2z2i-26" value="Oficina [Empresa]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-31" edge="1" parent="1" source="IrorZ5E536Ah-diO2z2i-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="IrorZ5E536Ah-diO2z2i-29" value="Oficina [Cliente]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-23" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="400" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-39" edge="1" parent="1" source="IrorZ5E536Ah-diO2z2i-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="IrorZ5E536Ah-diO2z2i-32">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="140" y="620" />
+              <mxPoint x="340" y="620" />
+              <mxPoint x="340" y="630" />
+              <mxPoint x="510" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="realizar sala de conferencia&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="120" x="80" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Preparar presentación&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="120" x="230" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-30" edge="1" parent="1" source="IrorZ5E536Ah-diO2z2i-29" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="IrorZ5E536Ah-diO2z2i-32" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="290" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-38" edge="1" parent="1" source="IrorZ5E536Ah-diO2z2i-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="IrorZ5E536Ah-diO2z2i-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Prepara un borrador&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="120" x="480" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Envia al consultor" vertex="1">
+          <mxGeometry height="40" width="120" x="490" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-36" edge="1" parent="1" source="IrorZ5E536Ah-diO2z2i-35" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;" target="IrorZ5E536Ah-diO2z2i-37" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="550" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-42" edge="1" parent="1" source="IrorZ5E536Ah-diO2z2i-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="IrorZ5E536Ah-diO2z2i-40" value="[Ok]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="740" />
+              <mxPoint x="280" y="780" />
+              <mxPoint x="200" y="780" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-47" edge="1" parent="1" source="IrorZ5E536Ah-diO2z2i-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" target="IrorZ5E536Ah-diO2z2i-50" value="[Not ok]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-37" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="solution problem" vertex="1">
+          <mxGeometry height="80" width="80" x="320" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-45" edge="1" parent="1" source="IrorZ5E536Ah-diO2z2i-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="IrorZ5E536Ah-diO2z2i-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Crea propuesta" vertex="1">
+          <mxGeometry height="40" width="120" x="160" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-52" edge="1" parent="1" source="IrorZ5E536Ah-diO2z2i-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="IrorZ5E536Ah-diO2z2i-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Envia al cliente" vertex="1">
+          <mxGeometry height="40" width="120" x="270" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-46" parent="1" style="shape=sumEllipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;backgroundOutline=1;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="470" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Asiste" vertex="1">
+          <mxGeometry height="40" width="120" x="470" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-49" edge="1" parent="1" source="IrorZ5E536Ah-diO2z2i-48" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;" target="IrorZ5E536Ah-diO2z2i-23" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IrorZ5E536Ah-diO2z2i-50" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="120" y="720" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

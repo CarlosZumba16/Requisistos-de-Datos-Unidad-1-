@@ -1,0 +1,71 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="DSScudHTI-XJYtvTzh8a">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="6doEioEPheyFjYas6kCF-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;" value="Sistema E-mart&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="410" width="400" x="190" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6doEioEPheyFjYas6kCF-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Vender producto" vertex="1">
+          <mxGeometry height="60" width="140" x="230" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="6doEioEPheyFjYas6kCF-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Registrar venta" vertex="1">
+          <mxGeometry height="60" width="140" x="230" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="6doEioEPheyFjYas6kCF-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Revisar disponibilidad" vertex="1">
+          <mxGeometry height="60" width="140" x="240" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="6doEioEPheyFjYas6kCF-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Generar informe econ" vertex="1">
+          <mxGeometry height="60" width="140" x="430" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="6doEioEPheyFjYas6kCF-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Emitir factura" vertex="1">
+          <mxGeometry height="60" width="140" x="420" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="6doEioEPheyFjYas6kCF-12" edge="1" parent="1" source="6doEioEPheyFjYas6kCF-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;" target="6doEioEPheyFjYas6kCF-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6doEioEPheyFjYas6kCF-13" edge="1" parent="1" source="6doEioEPheyFjYas6kCF-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;" target="6doEioEPheyFjYas6kCF-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="180" />
+              <mxPoint x="20" y="250" />
+              <mxPoint x="120" y="250" />
+              <mxPoint x="120" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6doEioEPheyFjYas6kCF-7" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="Vendedor" vertex="1">
+          <mxGeometry height="60" width="30" x="50" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="6doEioEPheyFjYas6kCF-11" edge="1" parent="1" source="6doEioEPheyFjYas6kCF-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;" target="6doEioEPheyFjYas6kCF-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6doEioEPheyFjYas6kCF-8" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="Gerente&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="30" x="690" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="6doEioEPheyFjYas6kCF-10" edge="1" parent="1" source="6doEioEPheyFjYas6kCF-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;" target="6doEioEPheyFjYas6kCF-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6doEioEPheyFjYas6kCF-9" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="Cliente&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="700" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="6doEioEPheyFjYas6kCF-14" edge="1" parent="1" source="6doEioEPheyFjYas6kCF-3" style="endArrow=none;dashed=1;html=1;rounded=0;startArrow=classic;startFill=1;" target="6doEioEPheyFjYas6kCF-2" value="&amp;lt; include &amp;gt;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="320" as="sourcePoint" />
+            <mxPoint x="440" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6doEioEPheyFjYas6kCF-15" edge="1" parent="1" source="6doEioEPheyFjYas6kCF-3" style="endArrow=none;dashed=1;html=1;rounded=0;startArrow=classic;startFill=1;" target="6doEioEPheyFjYas6kCF-6" value="&amp;lt; extends &amp;gt;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="320" as="sourcePoint" />
+            <mxPoint x="440" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CRYGogq3qJRo4IAKOp-7-1" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Nota:&lt;/b&gt; Realizar un diagrama de Uso de Caso para un sistema de E-mart" vertex="1">
+          <mxGeometry height="30" width="270" x="90" y="540" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
